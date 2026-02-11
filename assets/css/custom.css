@@ -1,0 +1,34 @@
+:root {
+    --primary: #7A091F;
+    --secondary: #6c757d;
+    --light: #f8f9fa;
+}
+
+/* Navbar */
+.navbar {
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.navbar-brand img {
+    height: 40px;
+}
+.navbar .nav-link {
+    color: var(--primary);
+    font-weight: 500;
+}
+.btn-primary {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+/* Cards */
+.card-header {
+    background-color: var(--primary);
+    color: white;
+}
+
+/* Login Page */
+.login-logo {
+    max-width: 120px;
+    margin: 0 auto 20px;
+}

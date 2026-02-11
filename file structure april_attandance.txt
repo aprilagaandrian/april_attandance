@@ -1,0 +1,27 @@
+april_attandance/
+├── assets/
+│   ├── css/ (Bootstrap + custom.css)
+│   ├── js/ (custom.js)
+│   └── img/ (ISPSC logo)
+├── includes/
+│   ├── config.php (DB connection)
+│   ├── auth_check.php (Session validation)
+│   ├── header.php (Navbar)
+│   └── footer.php
+├── admin/
+│   ├── dashboard.php
+│   ├── manage_users.php
+│   ├── manage_classes.php
+│   ├── manage_students.php
+│   └── reports.php
+├── teacher/
+│   ├── dashboard.php
+│   ├── attendance.php
+│   └── reports.php
+├── ajax/
+│   ├── get_class_students.php
+│   ├── save_attendance.php
+│   └── export_csv.php
+├── login.php
+├── logout.php
+└── index.php (redirect to login)
